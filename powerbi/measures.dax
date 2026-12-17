@@ -1,0 +1,29 @@
+// Create each one with Home > New measure, on the fact_contact table.
+
+Clients = COUNTROWS(fact_contact)
+
+Calls = SUM(fact_contact[calls_made])
+
+Deposits = SUM(fact_contact[subscribed])
+
+Conversion Rate = DIVIDE([Deposits], [Clients])
+
+Calls per Deposit = DIVIDE([Calls], [Deposits])
+
+// These two need the "Call Cap" numeric parameter (see BUILD_GUIDE.md, step 3)
+
+Calls Saved % =
+VAR Cap = [Call Cap Value]
+RETURN
+    DIVIDE(
+        SUMX(fact_contact, MAX(fact_contact[calls_made] - Cap, 0)),
+        [Calls]
+    )
+
+Deposits Kept % =
+VAR Cap = [Call Cap Value]
+RETURN
+    DIVIDE(
+        CALCULATE([Deposits], KEEPFILTERS(fact_contact[calls_made] <= Cap)),
+        [Deposits]
+    )

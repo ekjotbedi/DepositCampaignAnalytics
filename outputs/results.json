@@ -1,0 +1,45 @@
+{
+  "hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "Calls 1-6 convert better than later calls",
+      "rate_a": 0.04832701851753028,
+      "rate_b": 0.009219269102990034,
+      "p_value": 2.2000778658905766e-86,
+      "basis": "Per call"
+    },
+    {
+      "id": "H2",
+      "hypothesis": "Past buyers convert better than clients never contacted before",
+      "rate_a": 0.651128914785142,
+      "rate_b": 0.08832381648898766,
+      "p_value": 0.0,
+      "basis": "Per client"
+    },
+    {
+      "id": "H3",
+      "hypothesis": "Cellular converts better than landline",
+      "rate_a": 0.14738855940309928,
+      "rate_b": 0.05232364869357091,
+      "p_value": 1.7187406241263769e-189,
+      "basis": "Per client"
+    }
+  ],
+  "channel_gap_within_month": 0.058368129211991054,
+  "call_cap": 6,
+  "calls_saved": 0.11386957960940086,
+  "deposits_lost": 0.023927570597111446,
+  "model": {
+    "test_auc": 0.6847649547522058,
+    "random_split_auc": 0.7154595872732763,
+    "walk_forward_auc": [
+      0.5362283572226272,
+      0.5364578567385017,
+      0.4301306622362213,
+      0.5565432188440387
+    ],
+    "test_from": "2009-05-01",
+    "test_clients": 8236
+  },
+  "top_40_percent_captures": 0.5809373769200472
+}

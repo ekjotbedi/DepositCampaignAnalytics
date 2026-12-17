@@ -1,0 +1,7 @@
+{
+  "name": "Deposit Campaign",
+  "dataColors": ["#1F4E79", "#C55A11", "#5B8DB8", "#7F7F7F", "#A9C4DC", "#E8B48C"],
+  "background": "#FFFFFF",
+  "foreground": "#262626",
+  "tableAccent": "#1F4E79"
+}
